@@ -7,7 +7,6 @@ use Rector\CodeQuality\Rector\Isset_\IssetOnPropertyObjectToPropertyExistsRector
 use Rector\CodingStyle\Rector\Catch_\CatchExceptionNameMatchingTypeRector;
 use Rector\CodingStyle\Rector\ClassLike\NewlineBetweenClassLikeStmtsRector;
 use Rector\CodingStyle\Rector\ClassMethod\NewlineBeforeNewAssignSetRector;
-use Rector\CodingStyle\Rector\Stmt\NewlineAfterStatementRector;
 use Rector\CodingStyle\Rector\String_\SimplifyQuoteEscapeRector;
 use Rector\Config\RectorConfig;
 use Rector\DowngradePhp74\Rector\ArrowFunction\ArrowFunctionToAnonymousFunctionRector;
@@ -50,9 +49,6 @@ return RectorConfig::configure()
         codingStyle: true,
         typeDeclarations: true,
         privatization: true,
-        instanceOf: true,
-        if: true,
-        earlyReturn: true,
         carbon: true,
         rectorPreset: true,
         phpunitCodeQuality: true,
@@ -75,7 +71,6 @@ return RectorConfig::configure()
         // Breaks many of the attribute-related methods in RPG systems.
         MigrateToSimplifiedAttributeRector::class,
         NewMethodCallWithoutParenthesesRector::class,
-        NewlineAfterStatementRector::class,
         NewlineBeforeNewAssignSetRector::class,
         NewlineBetweenClassLikeStmtsRector::class,
         NoSetupWithParentCallOverrideRector::class,
