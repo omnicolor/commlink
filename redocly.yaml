@@ -55,7 +55,6 @@ rules:
   paths-kebab-case: error
 
   no-enum-type-mismatch: error
-  no-example-value-and-externalValue: error
   no-invalid-media-type-examples: error
   no-invalid-schema-examples: error
   request-mime-type:
@@ -72,6 +71,7 @@ rules:
   response-contains-header: error
   response-contains-property: error
   scalar-property-missing-example: off
+  spec-example-values: warn
   required-string-property-missing-min-length: off
 
   no-empty-servers: error
