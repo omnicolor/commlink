@@ -19,7 +19,6 @@
     },
     "type": "module",
     "dependencies": {
-        "npm": "^12.2.3",
         "yaml": "^2.8.2"
     }
 }
