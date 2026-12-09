@@ -19,8 +19,11 @@ class EachIsAValid implements ValidationRule
     /**
      * Determine if the validation rule passes.
      */
-    public function validate($attribute, $value, Closure $fail): void
-    {
+    public function validate(
+        mixed $attribute,
+        mixed $value,
+        Closure $fail,
+    ): void {
         /** @var array<int, mixed> */
         $items = $this->classname::all();
         $validValues = collect($items)->pluck('id');
